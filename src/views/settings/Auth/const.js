@@ -50,22 +50,6 @@ export function getAuthItems() {
       description: i18n.t('Saml2Summary')
     },
     {
-      name: 'OAuth2',
-      logo: require('@/assets/img/auth/oauth2_logo.png'),
-      title: i18n.t('OAuth2'),
-      authKey: 'AUTH_OAUTH2',
-      type: 'SSO',
-      description: i18n.t('OAuth2Summary')
-    },
-    {
-      name: 'WeCom',
-      logo: require('@/assets/img/auth/wecom_logo.png'),
-      title: i18n.t('WeCom'),
-      authKey: 'AUTH_WECOM',
-      type: 'IdP',
-      description: i18n.t('WeComSummary')
-    },
-    {
       name: 'DingTalk',
       logo: require('@/assets/img/auth/dingtalk_logo.webp'),
       title: i18n.t('DingTalk'),
@@ -123,6 +107,22 @@ export function getAuthItems() {
       authKey: 'AUTH_CAS',
       description: i18n.t('CasSummary'),
       type: 'SSO'
+    },
+    {
+      name: 'OAuth2',
+      logo: require('@/assets/img/auth/oauth2_logo.png'),
+      title: i18n.t('OAuth2'),
+      authKey: 'AUTH_OAUTH2',
+      type: 'SSO',
+      description: i18n.t('OAuth2Summary')
+    },
+    {
+      name: 'WeCom',
+      logo: require('@/assets/img/auth/wecom_logo.png'),
+      title: i18n.t('WeCom'),
+      authKey: 'AUTH_WECOM',
+      type: 'IdP',
+      description: i18n.t('WeComSummary')
     },
     {
       name: 'Passkey',
